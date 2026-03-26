@@ -3,8 +3,8 @@
 
 ### Do not change the folder structure in this repo. ###
 
-## NAME: ~Adam Shaban~
-## STUDENT ID: ~33684046~
+## NAME: Adam Shaban
+## STUDENT ID: 33684046
 
 By submitting this work you are confirming that the work in this repo is your own, with all credit given to any sources of help. 
 Such sources might include software tools, internet tutorials/references, AI.
