@@ -18,6 +18,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.graphics.Color
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.Image
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.layout.ContentScale
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -42,14 +46,16 @@ fun MainPage(modifier: Modifier = Modifier) {
     ) {
         Row(modifier = Modifier.weight(1f)) {
             QuadrantItem(
-                title = "Text composable",
-                description = "Displays text and follows Material Design guidelines.",
+                title = "United Kingdom",
+                description = "UK Flag",
+                imageRes = R.drawable.uk_flag,
                 backgroundColor = Color(0xFFEADDFF),
                 modifier = Modifier.weight(1f)
             )
             QuadrantItem(
-                title = "Image composable",
-                description = "Creates a composable that lays out and draws a given Painter class object.",
+                title = "Lebanon",
+                description = "Lebanese Flag",
+                imageRes = R.drawable.lebanon_flag,
                 backgroundColor = Color(0xFFD0BCFF),
                 modifier = Modifier.weight(1f)
             )
@@ -57,14 +63,16 @@ fun MainPage(modifier: Modifier = Modifier) {
 
         Row(modifier = Modifier.weight(1f)) {
             QuadrantItem(
-                title = "Row composable",
-                description = "A layout composable that places its children in a horizontal sequence.",
+                title = "Germany",
+                description = "German Flag",
+                imageRes = R.drawable.germany_flag,
                 backgroundColor = Color(0xFFB69DF8),
                 modifier = Modifier.weight(1f)
             )
             QuadrantItem(
-                title = "Column composable",
-                description = "A layout composable that places its children in a vertical sequence.",
+                title = "Spain",
+                description = "Spanish Flag",
+                imageRes = R.drawable.spain_flag,
                 backgroundColor = Color(0xFFF6EDFF),
                 modifier = Modifier.weight(1f)
             )
@@ -76,6 +84,7 @@ fun MainPage(modifier: Modifier = Modifier) {
 fun QuadrantItem(
     title: String,
     description: String,
+    imageRes: Int,
     backgroundColor: Color,
     modifier: Modifier = Modifier
 ) {
@@ -87,6 +96,16 @@ fun QuadrantItem(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
+
+        Image(
+            painter = painterResource(imageRes),
+            contentDescription = title,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 8.dp),
+            contentScale = ContentScale.Crop
+        )
+
         Text(
             text = title,
             style = MaterialTheme.typography.titleMedium,
