@@ -15,7 +15,9 @@ import androidx.compose.material3.Text
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.Alignment
-
+import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -35,17 +37,20 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun MainPage(modifier: Modifier = Modifier) {
-    Column(modifier = modifier.fillMaxSize()) {
-
+    Column(
+        modifier = modifier.fillMaxSize()
+    ) {
         Row(modifier = Modifier.weight(1f)) {
             QuadrantItem(
                 title = "Text composable",
                 description = "Displays text and follows Material Design guidelines.",
+                backgroundColor = Color(0xFFEADDFF),
                 modifier = Modifier.weight(1f)
             )
             QuadrantItem(
                 title = "Image composable",
                 description = "Creates a composable that lays out and draws a given Painter class object.",
+                backgroundColor = Color(0xFFD0BCFF),
                 modifier = Modifier.weight(1f)
             )
         }
@@ -54,11 +59,13 @@ fun MainPage(modifier: Modifier = Modifier) {
             QuadrantItem(
                 title = "Row composable",
                 description = "A layout composable that places its children in a horizontal sequence.",
+                backgroundColor = Color(0xFFB69DF8),
                 modifier = Modifier.weight(1f)
             )
             QuadrantItem(
                 title = "Column composable",
                 description = "A layout composable that places its children in a vertical sequence.",
+                backgroundColor = Color(0xFFF6EDFF),
                 modifier = Modifier.weight(1f)
             )
         }
@@ -69,11 +76,13 @@ fun MainPage(modifier: Modifier = Modifier) {
 fun QuadrantItem(
     title: String,
     description: String,
+    backgroundColor: Color,
     modifier: Modifier = Modifier
 ) {
     Column(
         modifier = modifier
             .fillMaxSize()
+            .background(backgroundColor)
             .padding(16.dp),
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
