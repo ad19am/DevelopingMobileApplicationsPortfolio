@@ -26,6 +26,12 @@ object DataSource {
         R.string.coffee
     )
 
+    val toppings = listOf(
+        R.string.chocolate,
+        R.string.vanilla,
+        R.string.coffee
+    )
+
     val quantityOptions = listOf(
         Pair(R.string.one_cupcake, 1),
         Pair(R.string.six_cupcakes, 6),
