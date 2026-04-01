@@ -19,15 +19,15 @@ the /images folder in the top-level repo.\
 ---
 ### Woof ###
 
-| **First Part LIGHT ${\color{blue}-- completed}$** |    **First Part DARK ${\color{green}-- todo}$**     |
-|:-------------------------------------------------:|:---------------------------------------------:|
-|   ![woof part 1 - light](./images/mywoof2.png)    | ![woof part 1 - dark](./images/placeholder.jpg) |
+| **First Part LIGHT ${\color{blue}-- completed}$** | **First Part DARK ${\color{blue}-- completed}$** |
+|:-------------------------------------------------:|:------------------------------------------------:|
+|   ![woof part 1 - light](./images/mywoof2.png)    |  ![woof part 1 - dark](./images/mywoofdark.png)  |
 
 
 
-| **Extension LIGHT ${\color{blue}-- completed}$** |    **Extension DARK ${\color{green}-- todo}$**     |
-|:------------------------------------------------:|:---------------------------------------------:|
-|   ![woof part 1 - light](./images/mywoof2.png)   | ![woof part 1 - dark](./images/placeholder.jpg) |
+| **Extension LIGHT ${\color{blue}-- completed}$** | **Extension DARK ${\color{blue}-- completed}$** |
+|:------------------------------------------------:|:-----------------------------------------------:|
+|   ![woof part 1 - light](./images/mywoof2.png)   | ![woof part 1 - dark](./images/mywoofdark.png)  |
 
 ---
 
