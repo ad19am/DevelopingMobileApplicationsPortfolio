@@ -12,44 +12,44 @@ the /images folder in the top-level repo.\
 
 ### Quadrants ###
 
-|   **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**    |
-|:--------------------------------------------:|:--------------------------------------------:|
-| ![quadrant part 1](./images/placeholder.jpg) | ![quadrant part 2](./images/placeholder.jpg) |
+|    **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**     |
+|:---------------------------------------------:|:---------------------------------------------:|
+| ![quadrant part 1](./images/myquadrants1.png) | ![quadrant part 2](./images/myquadrants3.png) |
 
 ---
 ### Woof ###
 
-|    **First Part LIGHT ${\color{green}-- todo}$**    |    **First Part DARK ${\color{green}-- todo}$**     |
+| **First Part LIGHT ${\color{green}-- todo}$** |    **First Part DARK ${\color{green}-- todo}$**     |
 |:---------------------------------------------:|:---------------------------------------------:|
-| ![woof part 1 - light](./images/placeholder.jpg) | ![woof part 1 - dark](./images/placeholder.jpg) |
+| ![woof part 1 - light](./images/mywoof2.png)  | ![woof part 1 - dark](./images/placeholder.jpg) |
 
 
 
-|    **Extension LIGHT ${\color{green}-- todo}$**    |    **Extension DARK ${\color{green}-- todo}$**     |
-|:---------------------------------------------:|:---------------------------------------------:|
-| ![woof part 1 - light](./images/placeholder.jpg) | ![woof part 1 - dark](./images/placeholder.jpg) |
+| **Extension LIGHT ${\color{green}-- todo}$** |    **Extension DARK ${\color{green}-- todo}$**     |
+|:--------------------------------------------:|:---------------------------------------------:|
+| ![woof part 1 - light](./images/mywoof2.png) | ![woof part 1 - dark](./images/placeholder.jpg) |
 
 ---
 
 ### Affirmations ###
 
-|     **First Part ${\color{green}-- todo}$**     |     **Extension ${\color{green}-- todo}$**      |
-|:-----------------------------------------------:|:-----------------------------------------------:|
-| ![affirmation part 1](./images/placeholder.jpg) | ![affirmation part 2](./images/placeholder.jpg) |
+|       **First Part ${\color{green}-- todo}$**       |       **Extension ${\color{green}-- todo}$**        |
+|:---------------------------------------------------:|:---------------------------------------------------:|
+| ![affirmation part 1](./images/myaffirmations1.png) | ![affirmation part 2](./images/myaffirmations4.png) |
 
 
 ---
 
 ### Cupcake ###
 
-|    **First Part 1 ${\color{green}-- todo}$**    |    **First Part 2 ${\color{green}-- todo}$**     | **First Part 3 ${\color{green}-- todo}$**    |    **First Part 4 ${\color{green}-- todo}$**     |
-|:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:|
-| ![cupcake part 1 - 1](./images/placeholder.jpg) | ![cupcake part 1 - 2](./images/placeholder.jpg) | ![cupcake part 1 - 3](./images/placeholder.jpg) | ![cupcake part 1 - 4](./images/placeholder.jpg) |
+|   **First Part 1 ${\color{green}-- todo}$**    |   **First Part 2 ${\color{green}-- todo}$**    |   **First Part 3 ${\color{green}-- todo}$**    |   **First Part 4 ${\color{green}-- todo}$**    |
+|:----------------------------------------------:|:----------------------------------------------:|:----------------------------------------------:|:----------------------------------------------:|
+| ![cupcake part 1 - 1](./images/mycupcake1.png) | ![cupcake part 1 - 2](./images/mycupcake2.png) | ![cupcake part 1 - 3](./images/mycupcake4.png) | ![cupcake part 1 - 4](./images/mycupcake5.png) |
 
 
 
-|    **Extension 1 ${\color{green}-- todo}$**    |    **Extension 2 ${\color{green}-- todo}$**     | **Extension 3 ${\color{green}-- todo}$**    |    **Extension 4 ${\color{green}-- todo}$**     | **Extension 5 ${\color{green}-- todo}$**     |
-|:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:|:---------------------------------------------:| :---------------------------------------------:|
-| ![cupcake part 1 - 1](./images/placeholder.jpg) | ![cupcake part 1 - 2](./images/placeholder.jpg) | ![cupcake part 1 - 3](./images/placeholder.jpg) | ![cupcake part 1 - 4](./images/placeholder.jpg) | ![cupcake part 1 - 4](./images/placeholder.jpg) |
+|    **Extension 1 ${\color{green}-- todo}$**    |    **Extension 2 ${\color{green}-- todo}$**    |    **Extension 3 ${\color{green}-- todo}$**    |    **Extension 4 ${\color{green}-- todo}$**    | **Extension 5 ${\color{green}-- todo}$**     |
+|:----------------------------------------------:|:----------------------------------------------:|:----------------------------------------------:|:----------------------------------------------:| :---------------------------------------------:|
+| ![cupcake part 1 - 1](./images/mycupcake2.png) | ![cupcake part 1 - 2](./images/mycupcake3.png) | ![cupcake part 1 - 3](./images/mycupcake4.png) | ![cupcake part 1 - 4](./images/mycupcake5.png) | ![cupcake part 1 - 4](./images/mycupcake1.png) |
 
 ---
