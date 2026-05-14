@@ -65,6 +65,16 @@ There are three layers of state survival in Android. Recomposition, configuratio
 
 The observations made during testing are as follows; during the quiz, on question 6 of 10 with an answer already selected, rotating the emulator device from portrait to landscape, the screen rebuilt but the ViewModel was preserved as a result the question stayed on 6. The selection stayed highlighted and no reload spinner appeared. The same test was conducted on the topics screen in which the already loaded list of four topics stays put and no second trip to assets/.
 
+![Topics screen pre-redesign](./images/Screen4.png)
+*Figure 1: Topics list during early development, before the teal and amber theme and
+card redesign commits. Test used to verify rotation behaviour.*
+
+![Quiz mid question with selection on rotation](./images/Screen5.png)
+*Figure 2: A mid question screen with the user's selection highlighted.
+Rotating the device from this state preserved both the question index and
+the answer selection; ViewModel survived configuration change and
+`rememberSaveable` retained the in progress selection.*
+
 The ViewModel survived due to it being held by the ViewModelStoreOwner. For Compose Navigation, that is the navigation back stack entry. The Activity dies and is rebuilt; the back stack entry persists across the rebuild and the ViewModel inside it persists too.
 
 A simpler but less effective approach is if the quiz state had been held in a remember { mutableStateOf(0) } for currentIndex the rotation would have reset the user back to question 1. This validates why ViewModels exist. 
