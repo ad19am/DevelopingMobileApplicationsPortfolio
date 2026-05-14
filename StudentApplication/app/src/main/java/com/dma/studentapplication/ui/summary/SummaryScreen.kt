@@ -129,7 +129,8 @@ private fun AnswerBreakdownCard(answered: AnsweredQuestion) {
             Text(
                 text = answered.question.questionText,
                 style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.SemiBold
+                fontWeight = FontWeight.SemiBold,
+                color = accentColor
             )
 
             val userAnswerText =
@@ -150,7 +151,8 @@ private fun AnswerBreakdownCard(answered: AnsweredQuestion) {
                 Text(
                     text = "Correct answer: $correctText",
                     style = MaterialTheme.typography.bodyMedium,
-                    fontWeight = FontWeight.Medium
+                    fontWeight = FontWeight.Medium,
+                    color = CorrectGreenAccent
                 )
             }
         }
