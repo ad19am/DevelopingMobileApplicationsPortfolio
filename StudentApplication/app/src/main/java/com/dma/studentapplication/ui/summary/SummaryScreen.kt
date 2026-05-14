@@ -161,10 +161,10 @@ private fun AnswerBreakdownCard(answered: AnsweredQuestion) {
 
 private fun scoreCommentary(score: Int, total: Int): String = when {
     total == 0 -> "No questions answered."
-    score == total -> "Perfect — every question correct."
-    score >= total * 0.8 -> "Strong result — solid grasp of the topic."
-    score >= total * 0.5 -> "Decent — worth a second pass to lock it in."
-    else -> "More revision needed. Try the topic again."
+    score == total -> "Perfect! Every question correct."
+    score >= total * 0.8 -> "Strong result! Solid understanding of the topic."
+    score >= total * 0.5 -> "Decent - worth a second attempt."
+    else -> "More revision required! Try the topic again."
 }
 
 private val CorrectGreenContainer = Color(0xFFD7F5DC)

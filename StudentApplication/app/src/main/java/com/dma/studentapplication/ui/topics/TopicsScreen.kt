@@ -39,7 +39,7 @@ fun TopicsScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Choose a Topic") },
+                title = { Text("Android Student App: Choose a Topic") },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.primaryContainer,
                     titleContentColor = MaterialTheme.colorScheme.onPrimaryContainer

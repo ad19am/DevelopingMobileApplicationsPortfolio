@@ -54,6 +54,6 @@ class QuestionRepository(private val context: Context) {
         "jetpack_compose"   -> "Declarative UI, state, and composables"
         "kotlin"            -> "Language fundamentals and idioms"
         "viewmodel_&_room"  -> "State holders and local persistence"
-        else                -> "Ten multiple-choice questions"
+        else                -> "Ten multiple choice questions"
     }
 }
