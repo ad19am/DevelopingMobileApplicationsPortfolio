@@ -15,14 +15,14 @@ PLEASE COMMIT TO THE MAIN BRANCH
 ### Student Application ###
 (Please note that all these screens are not required - please add/remove as applicable)
 
-|   **Application Screen 1 ${\color{blue}-- completed}$**   |   **Application Screen 2 ${\color{blue}-- completed}$**    | **Application Screen 3 ${\color{blue}-- completed}$**   |
-|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| ![application part 1](./images/placeholder.jpg) | ![application part 2](./images/placeholder.jpg) |  ![application part 3](./images/placeholder.jpg) |
+| **Application Screen 1 ${\color{blue}-- completed}$** | **Application Screen 2 ${\color{blue}-- completed}$** | **Application Screen 3 ${\color{blue}-- completed}$** |
+|:-----------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------------------:|
+|      ![application part 1](./images/Screen1.png)      |      ![application part 2](./images/Screen2.png)      |      ![application part 3](./images/Screen3.png)      |
 
 
-|   **Application Screen 4 ${\color{green}-- todo}$** |   **Application Screen 5 ${\color{green}-- todo}$**   |   **Application Screen 6 ${\color{green}-- todo}$**    |
-|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| ![application part 4](./images/placeholder.jpg) | ![application part 5](./images/placeholder.jpg) | ![application part 6](./images/placeholder.jpg) |
+| **Application Screen 4 ${\color{blue}-- completed}$** | **Application Screen 5 ${\color{blue}-- completed}$** | **Application Screen 6 ${\color{blue}-- completed}$** |
+|:-----------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------------------:|
+|      ![application part 4](./images/Screen6.png)      |      ![application part 5](./images/Screen4.png)      |      ![application part 6](./images/Screen5.png)      |
 
 
 ---
