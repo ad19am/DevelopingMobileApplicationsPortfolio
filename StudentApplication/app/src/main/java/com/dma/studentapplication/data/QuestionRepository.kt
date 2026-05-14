@@ -9,7 +9,8 @@ import kotlinx.serialization.json.Json
 
 data class TopicSummary(
     val fileName: String,
-    val displayName: String
+    val displayName: String,
+    val description: String
 )
 
 class QuestionRepository(private val context: Context) {
@@ -22,7 +23,8 @@ class QuestionRepository(private val context: Context) {
             ?.map { fileName ->
                 TopicSummary(
                     fileName = fileName,
-                    displayName = fileName.toDisplayName()
+                    displayName = fileName.toDisplayName(),
+                    description = fileName.toDescription()
                 )
             }
             ?.sortedBy { it.displayName }
@@ -47,4 +49,11 @@ class QuestionRepository(private val context: Context) {
                     if (c.isLowerCase()) c.titlecase() else c.toString()
                 }
             }
+    private fun String.toDescription(): String = when (removeSuffix(".json").lowercase()) {
+        "activity_&_intent" -> "Lifecycle callbacks and inter-component navigation"
+        "jetpack_compose"   -> "Declarative UI, state, and composables"
+        "kotlin"            -> "Language fundamentals and idioms"
+        "viewmodel_&_room"  -> "State holders and local persistence"
+        else                -> "Ten multiple-choice questions"
+    }
 }
