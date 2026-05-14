@@ -16,6 +16,7 @@ import com.dma.studentapplication.data.QuizResultsHolder
 import com.dma.studentapplication.data.TopicSummary
 import com.dma.studentapplication.ui.quiz.QuizScreen
 import com.dma.studentapplication.ui.topics.TopicsScreen
+import com.dma.studentapplication.ui.summary.SummaryScreen
 
 object Routes {
     const val TOPICS = "topics"
@@ -69,17 +70,12 @@ fun AppNavigation() {
         }
 
         composable(Routes.SUMMARY) {
-            PlaceholderScreen("Summary\nScore: implementation next commit")
+            SummaryScreen(
+                onRestart = {
+                    QuizResultsHolder.clear()
+                    navController.popBackStack(Routes.TOPICS, inclusive = false)
+                }
+            )
         }
-    }
-}
-
-@Composable
-private fun PlaceholderScreen(label: String) {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center
-    ) {
-        Text(text = label, style = MaterialTheme.typography.bodyLarge)
     }
 }
